@@ -1,0 +1,1 @@
+El nostre projecte tracta de una pagina web creada a partir de branques del el git y github.
